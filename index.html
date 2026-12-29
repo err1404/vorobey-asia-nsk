@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Воробей Азия, Новосибирск: коктейльный бар, меню и бронь столика</title>
+<meta name="description" content="Коктейльный бар Воробей Азия на Советской, 13 в Новосибирске. Азиатская кухня, до 50 мест, по четвергам скидка 15% на меню кухни. Меню с ценами и бронь стола.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="sticky top-0 z-40 border-b border-line bg-night/95">
+  <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
+    <a href="#top" class="flex min-h-[44px] items-center font-serif text-xl font-bold">Воробей <span class="ml-1.5 text-chili">Азия</span></a>
+    <nav aria-label="Основная" class="hidden md:block">
+      <ul class="flex items-center gap-6 text-[15px]">
+        <li><a class="inline-flex min-h-[44px] items-center hover:text-chili" href="#promo">Акции</a></li>
+        <li><a class="inline-flex min-h-[44px] items-center hover:text-chili" href="#menu">Меню</a></li>
+        <li><a class="inline-flex min-h-[44px] items-center hover:text-chili" href="#booking">Бронь</a></li>
+        <li><a class="inline-flex min-h-[44px] items-center hover:text-chili" href="#contacts">Контакты</a></li>
+        <li><a class="btn btn-chili !min-h-[44px] !px-4" href="tel:+79137233633">+7 913 723-36-33</a></li>
+      </ul>
+    </nav>
+    <button id="burger" type="button" class="grid h-11 w-11 place-items-center border border-line hover:border-chili md:hidden" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2"><path id="burger-open" d="M3 6h16M3 11h16M3 16h16"/><path id="burger-close" class="hidden" d="M4 4l14 14M18 4L4 18"/></svg>
+    </button>
+  </div>
+  <nav id="mobile-menu" aria-label="Мобильное меню" class="hidden border-t border-line bg-panel md:hidden">
+    <ul class="mx-auto max-w-6xl px-4 py-2 text-lg">
+      <li><a class="flex min-h-[48px] items-center border-b border-line" href="#promo">Акции</a></li>
+      <li><a class="flex min-h-[48px] items-center border-b border-line" href="#menu">Меню</a></li>
+      <li><a class="flex min-h-[48px] items-center border-b border-line" href="#booking">Бронь</a></li>
+      <li><a class="flex min-h-[48px] items-center border-b border-line" href="#contacts">Контакты</a></li>
+      <li><a class="btn btn-chili my-3 w-full" href="tel:+79137233633">Позвонить +7 913 723-36-33</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="mx-auto grid max-w-6xl gap-10 px-4 pb-16 pt-12 lg:grid-cols-12 lg:pt-20">
+    <div class="lg:col-span-7">
+      <h1 class="font-serif text-5xl font-bold leading-[1.02] sm:text-7xl">Воробей<br><span class="text-chili">Азия</span></h1>
+      <p class="mt-6 max-w-xl text-xl leading-snug text-bone">Бар, где Азия чувствуется в каждом глотке. Ждём тебя на Советской, 13.</p>
+      <p class="mt-3 max-w-xl text-dim">Коктейльный бар в Тихом центре, цокольный этаж. До 50 мест, заказ столиков, Wi-Fi для гостей, чай с собой.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a class="btn btn-chili" href="#booking">Забронировать стол</a>
+        <a class="btn btn-line" href="#menu">Выбрать блюда</a>
+      </div>
+    </div>
+    <aside class="self-end border border-line bg-panel p-6 lg:col-span-5" aria-label="Сегодня в баре">
+      <p class="text-sm text-dim">Сегодня</p>
+      <p id="open-status" class="mt-1 font-serif text-3xl font-bold" aria-live="polite">Считаем часы работы</p>
+      <dl class="mt-5 divide-y divide-line text-[15px]">
+        <div class="flex justify-between gap-4 py-2.5"><dt class="text-dim">Пн–Чт</dt><dd>16:00–01:00</dd></div>
+        <div class="flex justify-between gap-4 py-2.5"><dt class="text-dim">Пт–Сб</dt><dd>16:00–03:00</dd></div>
+        <div class="flex justify-between gap-4 py-2.5"><dt class="text-dim">Вс</dt><dd>14:00–01:00</dd></div>
+      </dl>
+      <p class="mt-4 text-sm text-dim">Рейтинг в 2ГИС 4.7, 576 оценок.</p>
+    </aside>
+  </section>
+
+  <section id="promo" class="border-y border-line bg-chili text-night">
+    <div class="mx-auto grid max-w-6xl gap-px px-4 py-12 md:grid-cols-12 md:gap-10">
+      <div class="md:col-span-7">
+        <h2 class="font-serif text-4xl font-bold sm:text-5xl">По четвергам минус 15% на меню кухни</h2>
+        <p class="mt-3 max-w-lg text-lg">Скидка действует каждый четверг. Выберите блюда ниже, и калькулятор покажет итог со скидкой, если выбран четверг.</p>
+      </div>
+      <div class="mt-8 border-t-2 border-night pt-6 md:col-span-5 md:mt-0 md:border-l-2 md:border-t-0 md:pl-8 md:pt-0">
+        <h3 class="font-serif text-2xl font-bold">Бронь стола приносит бонус</h3>
+        <p class="mt-2 text-lg">Комплимент будет ждать вас к приходу. Забронируйте по форме ниже или по телефону.</p>
+        <a class="mt-4 inline-flex min-h-[44px] items-center border-2 border-night px-5 font-semibold hover:bg-night hover:text-chili" href="#booking">Перейти к брони</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="mx-auto max-w-6xl px-4 py-16">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div>
+        <h2 class="font-serif text-4xl font-bold sm:text-5xl">Меню кухни</h2>
+        <p class="mt-2 max-w-xl text-dim">31 позиция. Цены из карточки 2ГИС, обновлено 16 ноября 2026, вес порций в 2ГИС не указан. Отмечайте блюда счётчиком, они попадут в бронь.</p>
+      </div>
+    </div>
+
+    <div id="cats" class="-mx-4 mt-8 flex gap-2 overflow-x-auto px-4 pb-2" role="group" aria-label="Категории меню"></div>
+
+    <div class="mt-4 grid gap-10 lg:grid-cols-12">
+      <ul id="menu-list" class="divide-y divide-line border-y border-line lg:col-span-8"></ul>
+
+      <aside class="lg:col-span-4">
+        <div class="border border-line bg-panel p-5 lg:sticky lg:top-24" aria-label="Ваш выбор">
+          <h3 class="font-serif text-2xl font-bold">Ваш выбор</h3>
+          <p id="cart-empty" class="mt-3 text-dim">Пока пусто. Нажмите плюс у блюда, чтобы добавить его к брони.</p>
+          <ul id="cart-list" class="mt-3 hidden divide-y divide-line text-[15px]"></ul>
+          <div id="cart-sum" class="mt-4 hidden border-t border-line pt-4">
+            <div class="flex justify-between"><span class="text-dim">Блюд</span><span id="cart-count">0</span></div>
+            <div class="mt-1 flex justify-between text-xl font-bold"><span>Итого</span><span id="cart-total" class="font-serif">0 ₽</span></div>
+            <p class="mt-2 text-sm text-dim">В четверг скидка 15% считается в блоке брони.</p>
+            <div class="mt-4 flex gap-2">
+              <a class="btn btn-chili flex-1" href="#booking">К брони</a>
+              <button id="cart-clear" type="button" class="btn btn-line">Очистить</button>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="booking" class="border-t border-line bg-panel">
+    <div class="mx-auto grid max-w-6xl gap-10 px-4 py-16 lg:grid-cols-12">
+      <div class="lg:col-span-7">
+        <h2 class="font-serif text-4xl font-bold sm:text-5xl">Бронь стола</h2>
+        <p class="mt-2 max-w-xl text-dim">Время в списке подстроено под график бара на выбранный день.</p>
+
+        <form id="book-form" class="mt-8 grid gap-5 sm:grid-cols-2" novalidate>
+          <div>
+            <label for="f-name" class="mb-1.5 block text-sm font-semibold">Имя</label>
+            <input id="f-name" name="name" class="field" type="text" autocomplete="given-name" placeholder="Как к вам обращаться" required>
+            <p class="mt-1 hidden text-sm text-chili" data-err="name">Укажите имя.</p>
+          </div>
+          <div>
+            <label for="f-phone" class="mb-1.5 block text-sm font-semibold">Телефон</label>
+            <input id="f-phone" name="phone" class="field" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 900 000-00-00" required>
+            <p class="mt-1 hidden text-sm text-chili" data-err="phone">Введите телефон полностью, 11 цифр.</p>
+          </div>
+          <div>
+            <label for="f-date" class="mb-1.5 block text-sm font-semibold">Дата</label>
+            <input id="f-date" name="date" class="field" type="date" required>
+            <p class="mt-1 hidden text-sm text-chili" data-err="date">Выберите дату не раньше сегодняшней.</p>
+          </div>
+          <div>
+            <label for="f-time" class="mb-1.5 block text-sm font-semibold">Время</label>
+            <select id="f-time" name="time" class="field" required></select>
+            <p class="mt-1 hidden text-sm text-chili" data-err="time">Выберите время.</p>
+          </div>
+          <div>
+            <span id="g-label" class="mb-1.5 block text-sm font-semibold">Гостей</span>
+            <div class="flex items-center gap-3" role="group" aria-labelledby="g-label">
+              <button id="g-minus" type="button" class="step" aria-label="Меньше гостей">&minus;</button>
+              <output id="g-val" class="min-w-[2ch] text-center text-xl font-bold" aria-live="polite">2</output>
+              <button id="g-plus" type="button" class="step" aria-label="Больше гостей">+</button>
+              <span class="text-sm text-dim">до 50 мест</span>
+            </div>
+          </div>
+          <div class="sm:col-span-2">
+            <label for="f-note" class="mb-1.5 block text-sm font-semibold">Пожелания</label>
+            <textarea id="f-note" name="note" rows="3" class="field" placeholder="Например, столик у окна или повод"></textarea>
+          </div>
+          <div class="sm:col-span-2">
+            <p id="form-error" class="mb-3 hidden border border-chili p-3 text-sm" role="alert">Проверьте отмеченные поля.</p>
+            <button id="book-submit" type="submit" class="btn btn-chili w-full sm:w-auto">Забронировать стол</button>
+          </div>
+        </form>
+
+        <div id="book-ok" class="mt-8 hidden border border-chili p-6" role="status" tabindex="-1">
+          <h3 class="font-serif text-2xl font-bold">Заявка сформирована</h3>
+          <p class="mt-2 text-dim">Демо-режим: на сервер заявка пока не уходит. Ниже текст, который получит бар. Его можно отправить в WhatsApp бара или скопировать.</p>
+          <pre id="book-msg" class="mt-4 whitespace-pre-wrap break-words border border-line bg-night p-4 font-sans text-[15px]"></pre>
+          <div class="mt-4 flex flex-wrap gap-3">
+            <a id="book-wa" class="btn btn-chili" href="https://wa.me/79134748354" target="_blank" rel="noopener">Отправить в WhatsApp</a>
+            <button id="book-copy" type="button" class="btn btn-line">Скопировать текст</button>
+            <button id="book-again" type="button" class="btn btn-line">Изменить заявку</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="lg:col-span-5">
+        <div class="border border-line bg-night p-5 lg:sticky lg:top-24">
+          <h3 class="font-serif text-2xl font-bold">Предзаказ к столу</h3>
+          <p id="pre-empty" class="mt-3 text-dim">Блюда не выбраны. Бронь можно оформить и без предзаказа.</p>
+          <ul id="pre-list" class="mt-3 hidden divide-y divide-line text-[15px]"></ul>
+          <div id="pre-sum" class="mt-4 hidden border-t border-line pt-4 text-[15px]">
+            <div class="flex justify-between"><span class="text-dim">Сумма блюд</span><span id="pre-sub">0 ₽</span></div>
+            <div id="pre-disc-row" class="mt-1 hidden justify-between text-chili"><span>Скидка четверга 15%</span><span id="pre-disc">0 ₽</span></div>
+            <div class="mt-2 flex justify-between text-xl font-bold"><span>К оплате в баре</span><span id="pre-total" class="font-serif">0 ₽</span></div>
+            <p class="mt-2 text-sm text-dim">Расчёт ориентировочный: скидка по условию акции в 2ГИС, итог подтверждает бар.</p>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="contacts" class="mx-auto grid max-w-6xl gap-10 px-4 py-16 lg:grid-cols-12">
+    <div class="lg:col-span-5">
+      <h2 class="font-serif text-4xl font-bold">Как найти</h2>
+      <address class="mt-5 text-lg not-italic leading-relaxed">
+        Советская улица, 13, цокольный этаж<br>
+        Тихий центр, Железнодорожный район, Новосибирск, 630007
+      </address>
+      <p class="mt-3 text-dim">Ближайшие остановки и станции: Центр (600 м), Правая Обь (600 м), Площадь Ленина (800 м).</p>
+      <a class="btn btn-line mt-5" href="https://2gis.ru/novosibirsk/firm/70000001104632967" target="_blank" rel="noopener">Открыть в 2ГИС</a>
+    </div>
+    <div class="lg:col-span-7 lg:pl-10">
+      <h3 class="font-serif text-2xl font-bold">Связь</h3>
+      <ul class="mt-4 divide-y divide-line border-y border-line text-lg">
+        <li><a class="flex min-h-[52px] items-center justify-between gap-4 hover:text-chili" href="tel:+79137233633"><span class="text-dim text-base">Телефон</span>+7 913 723-36-33</a></li>
+        <li><a class="flex min-h-[52px] items-center justify-between gap-4 hover:text-chili" href="https://t.me/vorobey_asia" target="_blank" rel="noopener"><span class="text-dim text-base">Telegram</span>@vorobey_asia</a></li>
+        <li><a class="flex min-h-[52px] items-center justify-between gap-4 hover:text-chili" href="https://wa.me/79134748354" target="_blank" rel="noopener"><span class="text-dim text-base">WhatsApp</span>+7 913 474-83-54</a></li>
+        <li><a class="flex min-h-[52px] items-center justify-between gap-4 hover:text-chili" href="mailto:vorobeygroup@gmail.com"><span class="text-dim text-base">Почта</span>vorobeygroup@gmail.com</a></li>
+      </ul>
+      <p class="mt-4 text-dim">Оплата: картой, наличными, через банк, по QR-коду.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="border-t border-line">
+  <div class="mx-auto max-w-6xl px-4 py-8 text-sm text-dim">
+    <p>Демо-лендинг по данным карточки 2ГИС. Не является официальным сайтом ООО «Лиман». Цены предоставлены владельцем фирмы и не являются публичной офертой.</p>
+  </div>
+</footer>
+
+<div id="mobile-bar" class="fixed inset-x-0 bottom-0 z-30 hidden border-t border-line bg-panel px-4 py-3 lg:hidden">
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-3">
+    <p class="text-[15px]"><span id="mb-count">0</span> блюд, <span id="mb-total" class="font-bold">0 ₽</span></p>
+    <a class="btn btn-chili !min-h-[44px]" href="#booking">К брони</a>
+  </div>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>
